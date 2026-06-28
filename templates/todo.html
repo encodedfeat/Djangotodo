@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow">
+                <div class="card-header text-center">
+                    <h3>📝 Todo App</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <!-- Input -->
+                    <div class="input-group mb-4">
+                        <input
+                            type="text"
+                            class="form-control"
+                            placeholder="Enter a new task"
+                        >
+                        <button class="btn btn-primary">
+                            Add
+                        </button>
+                    </div>
+
+                    <!-- Todo List -->
+                    <ul class="list-group">
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span>Learn HTML</span>
+
+                            <div>
+                                <button class="btn btn-warning btn-sm me-2">
+                                    Edit
+                                </button>
+                                <button class="btn btn-danger btn-sm">
+                                    Delete
+                                </button>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span>Learn Bootstrap</span>
+
+                            <div>
+                                <button class="btn btn-warning btn-sm me-2">
+                                    Edit
+                                </button>
+                                <button class="btn btn-danger btn-sm">
+                                    Delete
+                                </button>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span>Build Todo App</span>
+
+                            <div>
+                                <button class="btn btn-warning btn-sm me-2">
+                                    Edit
+                                </button>
+                                <button class="btn btn-danger btn-sm">
+                                    Delete
+                                </button>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
